@@ -305,7 +305,7 @@ impl Dashboard {
             return card.child(
                 div()
                     .text_color(cx.theme().muted_foreground)
-                    .child(tr(message.to_owned())),
+                    .child(tr(message)),
             );
         };
         let validation_error = settings.validate().err().map(|error| error.to_string());
