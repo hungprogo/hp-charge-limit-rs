@@ -240,9 +240,9 @@ impl Snapshot {
 
     pub fn bypass_label(&self) -> &'static str {
         if self.tray.bypass {
-            "Resume limiting"
+            t("Resume limiting")
         } else {
-            "Charge to full"
+            t("Charge to full")
         }
     }
 
