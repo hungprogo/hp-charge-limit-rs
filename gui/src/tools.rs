@@ -112,8 +112,8 @@ impl Dashboard {
         let detail = tr(detail);
         let answer = window.prompt(
             PromptLevel::Warning,
-            title,
-            Some(detail),
+            &title,
+            Some(&detail),
             &[PromptButton::cancel(tr("Cancel")), PromptButton::new(tr(button))],
             cx,
         );
